@@ -1,11 +1,11 @@
 # Trade Analytics Programming Lab
 
-Welcome to the **Trade Analytics Lab** starter repository. 
+Welcome to the **Trade Analytics Lab** starter repository.
 
-### Launch Lab 01 Instantly (Zero Setup)
-Click below to open Lab 01 directly in Google Colab:
-
-[![Open In Colab](https://google.com)](https://google.com)
+### How to Launch Lab 01 (Zero Setup)
+1. Go to Google Colab in your browser.
+2. Select the **GitHub** tab and enter `trade-analytics/trade-analytics-template`.
+3. Click `notebooks/Lab_01_Trade_Analytics.ipynb` to start coding.
 
 ### Lab Rules
 1. Never trust AI-generated SQL or Python outputs without running row-count and logic checks.
